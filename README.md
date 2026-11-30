@@ -707,6 +707,12 @@ https://github.com/chopmob-cloud/algovoi-rfc9421-conformance
 
 ## Related
 
+<!-- related:begin -->
+- [`algovoi-rfc9421-verifier`](https://github.com/chopmob-cloud/algovoi-rfc9421-verifier): the RFC 9421 verifier reference, in Python and TypeScript
+- [`algovoi-rfc9421-verifier-go`](https://github.com/chopmob-cloud/algovoi-rfc9421-verifier-go): the Go RFC 9421 verifier, byte-parity with Python and TypeScript
+- [`algovoi-rfc9421-verifier-rs`](https://github.com/chopmob-cloud/algovoi-rfc9421-verifier-rs): the Rust RFC 9421 verifier, byte-parity with Python and TypeScript
+<!-- related:end -->
+
 - [AlgoVoi substrate hub](https://chopmob-cloud.github.io/): the open canonicalisation + HTTP-signature substrate for agentic payments
 - [algovoi-jcs-conformance-vectors](https://github.com/chopmob-cloud/algovoi-jcs-conformance-vectors): the L1 RFC 8785 (JCS) canonicalisation conformance corpus
 - [algovoi-keyhygiene-conformance](https://github.com/chopmob-cloud/algovoi-keyhygiene-conformance): the L0 RSA/EC key-hygiene and primality soundness conformance corpus
